@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0046-permutations](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0078-subsets) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0367-valid-perfect-square) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AkshaykumarSanti/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
