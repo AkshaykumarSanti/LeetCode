@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0078-subsets) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0054-spiral-matrix) |
 | [0657-robot-return-to-origin](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0735-asteroid-collision) |
@@ -467,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AkshaykumarSanti/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
