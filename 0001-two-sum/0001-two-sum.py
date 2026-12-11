@@ -1,10 +1,12 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        h = {}
         
+        h = {}
+
         for i in range(len(nums)):
-            j = target - nums[i]
-            if j in h:
-                return [h[j],i]
+            need = target - nums[i]
+
+            if need in h:
+                return [h[need],i]
             else:
                 h[nums[i]] = i
