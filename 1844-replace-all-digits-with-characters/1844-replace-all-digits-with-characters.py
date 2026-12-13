@@ -5,5 +5,5 @@ class Solution:
         for i in range(1,len(s),2):
             num = int(s[i])
             s[i] = chr(ord(s[i-1]) + num)
-        
+
         return "".join(s)
