@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0143-reorder-list) |
 | [0165-compare-version-numbers](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0165-compare-version-numbers) |
+| [0202-happy-number](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0202-happy-number) |
 | [0443-string-compression](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0647-palindromic-substrings](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0647-palindromic-substrings) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0445-add-two-numbers-ii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0445-add-two-numbers-ii) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0139-word-break) |
+| [0202-happy-number](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0290-word-pattern) |
@@ -638,4 +641,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AkshaykumarSanti/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/AkshaykumarSanti/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
